@@ -1,0 +1,2519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuari Pass Trek — Packing Checklist (Dec 22, 2026)</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --primary-soft: #f0fdfa;
+      --primary-border: #99f6e4;
+      --have-bg: #ecfdf5;
+      --have-text: #065f46;
+      --have-border: #a7f3d0;
+      --have-solid: #059669;
+      --buy-bg: #fffbeb;
+      --buy-text: #92400e;
+      --buy-border: #fde68a;
+      --buy-solid: #d97706;
+      --rent-bg: #eff6ff;
+      --rent-text: #1e40af;
+      --rent-border: #bfdbfe;
+      --rent-solid: #2563eb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 14px 32px rgba(15, 23, 42, 0.16);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    /* Ultra-Compact Sticky Mini Progress Bar (Shown only when scrolled past header) */
+    .mini-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      z-index: 40;
+      transform: translateY(-110%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .mini-bar.visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mini-bar-inner {
+      max-width: 1040px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mini-progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .mini-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .mini-track {
+      width: 120px;
+      max-width: 32vw;
+      height: 7px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .mini-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .mini-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .mini-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    /* Natural-Scrolling Main Header */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .header-inner {
+      padding-top: 16px;
+      padding-bottom: 16px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0f766e, #0d9488);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .countdown-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: var(--surface-alt);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-danger-outline {
+      color: var(--danger);
+      border-color: #fecaca;
+    }
+
+    .btn-danger-outline:hover {
+      background: var(--danger-soft);
+    }
+
+    .btn-sm {
+      padding: 4px 10px;
+      font-size: 12px;
+      border-radius: 6px;
+    }
+
+    /* Readiness & Stats Section */
+    .readiness-section {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .readiness-bar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .readiness-progress {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .readiness-labels {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .readiness-title {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .readiness-numbers {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .stats-grid.hidden {
+      display: none;
+    }
+
+    .stat-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-card.stat-have {
+      background: var(--have-bg);
+      border-color: var(--have-border);
+      color: var(--have-text);
+    }
+
+    .stat-card.stat-buy {
+      background: var(--buy-bg);
+      border-color: var(--buy-border);
+      color: var(--buy-text);
+    }
+
+    .stat-card.stat-rent {
+      background: var(--rent-bg);
+      border-color: var(--rent-border);
+      color: var(--rent-text);
+    }
+
+    .stat-card.stat-unassigned {
+      background: #f1f5f9;
+      border-color: var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      opacity: 0.85;
+    }
+
+    .stat-value {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-top: 1px;
+    }
+
+    .stat-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Main Content Layout */
+    main.container {
+      padding-top: 18px;
+      padding-bottom: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Offloading Card */
+    .offload-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .offload-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .offload-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 42px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #cbd5e1;
+      transition: 0.2s;
+      border-radius: 999px;
+    }
+
+    .slider::before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.2s;
+      border-radius: 50%;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    }
+
+    .switch input:checked + .slider {
+      background-color: var(--buy-solid);
+    }
+
+    .switch input:checked + .slider::before {
+      transform: translateX(18px);
+    }
+
+    .offload-rules {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #78350f;
+      font-size: 13px;
+    }
+
+    .offload-rules.hidden {
+      display: none;
+    }
+
+    .offload-rules h4 {
+      margin: 0 0 6px 0;
+      font-size: 13px;
+      font-weight: 800;
+      color: #92400e;
+    }
+
+    .offload-rules ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 4px;
+    }
+
+    /* Controls Toolbar */
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 32px 8px 34px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      background: var(--surface-alt);
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      background: var(--surface);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--text-subtle);
+      cursor: pointer;
+      font-size: 15px;
+      padding: 2px 5px;
+      display: none;
+    }
+
+    .search-clear.visible {
+      display: block;
+    }
+
+    .group-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .group-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .group-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-tab {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-tab:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .filter-tab.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
+
+    /* Checklist Sections & Cards */
+    .sections-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .category-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .category-header {
+      padding: 12px 16px;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .category-header h2 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .category-header p {
+      margin: 2px 0 0 0;
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+
+    .category-count {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .items-divider > .item-row + .item-row {
+      border-top: 1px solid var(--border);
+    }
+
+    /* Individual Checklist Item Row */
+    .item-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 16px;
+      transition: background 0.12s ease;
+    }
+
+    .item-row:hover {
+      background: #f8fafc;
+    }
+
+    .item-row.packed {
+      background: #f8fafc;
+    }
+
+    .item-row.offload-highlight:not(.packed) {
+      background: #fffbeb;
+    }
+
+    .item-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 20px;
+      height: 20px;
+      margin: 2px 0 0 0;
+      border: 2px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--surface);
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .item-check:hover {
+      border-color: var(--primary);
+    }
+
+    .item-check:checked {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .item-check:checked::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 1px;
+      width: 5px;
+      height: 10px;
+      border: solid #ffffff;
+      border-width: 0 2.5px 2.5px 0;
+      transform: rotate(45deg);
+    }
+
+    .item-body {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .item-info {
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+
+    .item-title-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .item-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .item-row.packed .item-name {
+      text-decoration: line-through;
+      color: var(--text-subtle);
+      font-weight: 500;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .badge-qty {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+    }
+
+    .item-row.packed .badge-qty {
+      background: #f1f5f9;
+      color: var(--text-subtle);
+      border-color: var(--border);
+    }
+
+    .badge-tth-rent {
+      background: var(--rent-bg);
+      color: var(--rent-text);
+      border: 1px solid var(--rent-border);
+    }
+
+    .badge-tth-buy {
+      background: #f5f3ff;
+      color: #5b21b6;
+      border: 1px solid #ddd6fe;
+    }
+
+    .badge-cat {
+      background: #f1f5f9;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .item-note {
+      margin: 4px 0 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .item-note.warning {
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    .item-row.packed .item-note {
+      color: var(--text-subtle);
+    }
+
+    .offload-callout {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #78350f;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* Item Right Controls: Sourcing Pills + Edit/Delete */
+    .item-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .status-group {
+      display: inline-flex;
+      align-items: center;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .status-pill {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.12s ease;
+      white-space: nowrap;
+    }
+
+    .status-pill:hover {
+      background: rgba(255, 255, 255, 0.75);
+      color: var(--text);
+    }
+
+    .status-pill.active-have {
+      background: var(--have-solid);
+      color: #ffffff;
+      border-color: var(--have-solid);
+    }
+
+    .status-pill.active-buy {
+      background: var(--buy-solid);
+      color: #ffffff;
+      border-color: var(--buy-solid);
+    }
+
+    .status-pill.active-rent {
+      background: var(--rent-solid);
+      color: #ffffff;
+      border-color: var(--rent-solid);
+    }
+
+    .crud-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .icon-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-subtle);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .icon-btn:hover {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+
+    .icon-btn.delete:hover {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .print-status {
+      display: none;
+    }
+
+    /* Empty State */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      margin: 0 0 6px 0;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .empty-state p {
+      margin: 0 0 14px 0;
+      font-size: 13px;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(3px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.hidden {
+      display: none;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      max-width: 460px;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 20px;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .form-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      background: var(--surface);
+      color: var(--text);
+      outline: none;
+    }
+
+    .form-control:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .modal-footer {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .reset-option {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      transition: background 0.12s ease;
+    }
+
+    .reset-option:hover {
+      background: var(--surface-alt);
+    }
+
+    .reset-option.danger {
+      border-color: #fecaca;
+      background: var(--danger-soft);
+    }
+
+    .reset-option strong {
+      display: block;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .reset-option.danger strong {
+      color: var(--danger);
+    }
+
+    .reset-option span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 60;
+      transform: translateY(120%);
+      opacity: 0;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .toast.visible {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .toast-undo {
+      border: none;
+      background: #f59e0b;
+      color: #0f172a;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 680px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+      .mini-title {
+        display: none;
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      .no-print, .mini-bar, .toast, .modal-backdrop {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .category-card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+      }
+      .print-status {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 6px;
+        border: 1px solid #94a3b8;
+        border-radius: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Compact Sticky Mini Progress Bar (Appears only when scrolled past header) -->
+  <div id="miniBar" class="mini-bar no-print" aria-hidden="true">
+    <div class="mini-bar-inner">
+      <div class="mini-progress-wrap">
+        <span class="mini-title">Kuari Pass</span>
+        <div class="mini-track">
+          <div id="miniFill" class="mini-fill"></div>
+        </div>
+        <span id="miniText" class="mini-text">0/0 Packed (0%)</span>
+      </div>
+      <div class="mini-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-action="open-add">+ Add Item</button>
+        <button type="button" class="btn btn-sm" data-action="scroll-top">Top ↑</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Natural Scrolling Header -->
+  <header id="siteHeader" class="site-header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 20h18L14 6l-4.5 7.5L7 10l-4 10z"></path>
+            </svg>
+          </div>
+          <div>
+            <h1>Kuari Pass Trek — Packing Checklist</h1>
+            <div class="meta-row">
+              <span><strong>Dec 22, 2026</strong></span>
+              <span>•</span>
+              <span>Trek The Himalayas (4–6 Days Guide)</span>
+              <span>•</span>
+              <span id="countdownPill" class="countdown-pill">Calculating...</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-actions no-print">
+          <button type="button" class="btn btn-primary" data-action="open-add">+ Add Item</button>
+          <button type="button" class="btn" data-action="copy-summary">Copy Summary</button>
+          <button type="button" class="btn" data-action="print">Print</button>
+          <button type="button" class="btn btn-danger-outline" data-action="open-reset">Reset</button>
+        </div>
+      </div>
+
+      <!-- Packing Readiness & Collapsible Sourcing Stats -->
+      <div class="readiness-section">
+        <div class="readiness-bar-row">
+          <div class="readiness-progress">
+            <div class="readiness-labels">
+              <span class="readiness-title">Packing Readiness</span>
+              <span id="progressSummary" class="readiness-numbers">0 / 0 packed (0%)</span>
+            </div>
+            <div class="progress-track">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+          </div>
+          <button type="button" id="toggleStatsBtn" class="btn btn-sm no-print" data-action="toggle-stats">Hide Stats</button>
+        </div>
+
+        <div id="statsGrid" class="stats-grid">
+          <button type="button" class="stat-card stat-have" data-action="quick-filter" data-filter="have">
+            <div>
+              <span class="stat-label">Already Have</span>
+              <span id="statHave" class="stat-value">0</span>
+            </div>
+            <span class="stat-badge">✓</span>
+          </button>
+
+          <button type="button" class="stat-card stat-buy" data-action="quick-filter" data-filter="buy">
+            <div>
+              <span class="stat-label">Need to Buy</span>
+              <span id="statBuy" class="stat-value">0</span>
+            </div>
+            <span class="stat-badge">🛒</span>
+          </button>
+
+          <button type="button" class="stat-card stat-rent" data-action="quick-filter" data-filter="rent">
+            <div>
+              <span class="stat-label">Renting</span>
+              <span id="statRent" class="stat-value">0</span>
+            </div>
+            <span class="stat-badge">⇄</span>
+          </button>
+
+          <button type="button" class="stat-card stat-unassigned" data-action="quick-filter" data-filter="unassigned">
+            <div>
+              <span class="stat-label">Unassigned</span>
+              <span id="statUnassigned" class="stat-value">0</span>
+            </div>
+            <span class="stat-badge">?</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Offloading Mode Toggle & Guidelines -->
+    <section class="offload-box">
+      <div class="offload-header">
+        <div class="offload-title-wrap">
+          <label class="switch" aria-label="Toggle offloading mode">
+            <input type="checkbox" id="offloadCheckbox" />
+            <span class="slider"></span>
+          </label>
+          <div>
+            <strong style="font-size: 13.5px; display: block;">I am offloading my main bag on mules/porters</strong>
+            <span style="font-size: 12px; color: var(--text-subtle);">Highlights TTH offloading weight limits, bag restrictions, and mandatory daypack rules</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="offloadRules" class="offload-rules hidden">
+        <h4>TTH Offloading &amp; Base Locker Rules</h4>
+        <ul>
+          <li><strong>11 kg Maximum Weight Limit:</strong> Bags exceeding 11 kg incur a double baggage fee.</li>
+          <li><strong>Soft Bags Only:</strong> Carry a rucksack or soft duffle bag. <strong>Trolley bags or wheeled luggage are strictly not permitted.</strong></li>
+          <li><strong>No Breakables:</strong> Do not pack fragile or breakable items inside offloaded luggage.</li>
+          <li><strong>Mandatory Daypack (25–30L):</strong> You must carry your own 25–30L daypack with water, snacks, layers, and rain poncho on the trail.</li>
+          <li><strong>Free Base Locker Facility:</strong> Extra luggage can be stored at the base camp locker for free, provided it is packed in a proper zipped luggage bag (loose items or plastic bags are not accepted).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Search, Grouping & Filter Controls -->
+    <section class="toolbar no-print">
+      <div class="toolbar-top">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search gear, clothing, medicines, or notes..." />
+          <button type="button" id="searchClear" class="search-clear" data-action="clear-search" aria-label="Clear search">✕</button>
+        </div>
+
+        <div class="group-toggle" role="group" aria-label="Group items by">
+          <button type="button" class="group-btn active" data-action="set-group" data-group="category">Group: Category</button>
+          <button type="button" class="group-btn" data-action="set-group" data-group="status">Group: Have / Buy / Rent</button>
+        </div>
+      </div>
+
+      <div id="filterTabs" class="filter-tabs"></div>
+    </section>
+
+    <!-- Checklist Container -->
+    <section id="checklistContainer" class="sections-list" aria-live="polite"></section>
+
+  </main>
+
+  <!-- Add / Edit Item Modal -->
+  <div id="itemModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="itemModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="itemModalTitle">Add Packing Item</h3>
+        <button type="button" class="icon-btn" data-action="close-item-modal" aria-label="Close modal">✕</button>
+      </div>
+      <form id="itemForm" class="form-grid">
+        <input type="hidden" id="editItemId" value="" />
+        <div>
+          <label class="form-label" for="itemNameInput">Item Name *</label>
+          <input type="text" id="itemNameInput" class="form-control" required placeholder="e.g., Power Bank 10,000mAh" />
+        </div>
+
+        <div class="form-row-2">
+          <div>
+            <label class="form-label" for="itemCategoryInput">Category</label>
+            <select id="itemCategoryInput" class="form-control">
+              <option value="headwear">Headwear &amp; Neck</option>
+              <option value="upper">Upper Body Layers</option>
+              <option value="lower">Lower Body &amp; Footwear</option>
+              <option value="bags">Backpacks &amp; Offloading</option>
+              <option value="gear" selected>Trail Gear &amp; Accessories</option>
+              <option value="toiletries">Personal Toiletries</option>
+              <option value="firstaid">Personal First Aid Kit</option>
+              <option value="custom">Custom / Miscellaneous</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="itemQtyInput">Quantity / Spec</label>
+            <input type="text" id="itemQtyInput" class="form-control" value="1" placeholder="e.g., 2 Pairs" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div>
+            <label class="form-label" for="itemStatusInput">Sourcing Status</label>
+            <select id="itemStatusInput" class="form-control">
+              <option value="">Unassigned</option>
+              <option value="have">Already Have</option>
+              <option value="buy">Need to Buy</option>
+              <option value="rent">Renting</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="itemTthInput">TTH Availability</label>
+            <select id="itemTthInput" class="form-control">
+              <option value="">Self / Not Listed</option>
+              <option value="rent">Rentable via TTH</option>
+              <option value="purchase">Purchasable via TTH</option>
+              <option value="rent-purchase">Rent / Buy via TTH</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="form-label" for="itemNoteInput">Notes / Guidelines (Optional)</label>
+          <textarea id="itemNoteInput" class="form-control" rows="2" placeholder="e.g., Keep inside zip-lock pouch to prevent cold battery drain"></textarea>
+        </div>
+
+        <div>
+          <label class="checkbox-label">
+            <input type="checkbox" id="itemWarningInput" />
+            <span>Highlight note as an important warning</span>
+          </label>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn" data-action="close-item-modal">Cancel</button>
+          <button type="submit" id="itemSubmitBtn" class="btn btn-primary">Save Item</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Reset / Restore Modal -->
+  <div id="resetModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="resetModalTitle">Reset or Restore Checklist</h3>
+        <button type="button" class="icon-btn" data-action="close-reset-modal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="form-grid">
+        <button type="button" class="reset-option" data-action="confirm-reset" data-mode="packed">
+          <strong>Uncheck Packed Boxes Only</strong>
+          <span>Clears packed checkmarks while keeping your Have/Buy/Rent tags and custom edits.</span>
+        </button>
+
+        <button type="button" class="reset-option" data-action="confirm-reset" data-mode="statuses">
+          <strong>Clear Packed Boxes &amp; Have/Buy/Rent Tags</strong>
+          <span>Resets packing progress and sourcing statuses while keeping your item list edits.</span>
+        </button>
+
+        <button type="button" class="reset-option danger" data-action="confirm-reset" data-mode="factory">
+          <strong>Restore Original TTH Kuari Pass Checklist</strong>
+          <span>Reverts all edits and restores every default item from the Trek The Himalayas guide.</span>
+        </button>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn" data-action="close-reset-modal">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite">
+    <span id="toastText">Saved</span>
+    <button type="button" id="toastUndo" class="toast-undo" data-action="undo-delete" style="display: none;">Undo</button>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const CATEGORIES = [
+        { id: "headwear", title: "Headwear & Neck Protection", subtitle: "Sun glare, ear warmth & wind protection" },
+        { id: "upper", title: "Upper Body Layers", subtitle: "3-layer winter insulation system for sub-zero temperatures" },
+        { id: "lower", title: "Lower Body, Footwear & Gloves", subtitle: "Quick-dry trek pants, ankle support & campsite warmth" },
+        { id: "bags", title: "Backpacks & Offloading Gear", subtitle: "Main rucksack/duffle + mandatory trail daypack" },
+        { id: "gear", title: "Trail Gear & Accessories", subtitle: "Hydration, UV sunglasses, head torch, poles & rain cover" },
+        { id: "toiletries", title: "Personal Toiletries", subtitle: "High-altitude sun protection & personal hygiene" },
+        { id: "firstaid", title: "Personal First Aid Kit", subtitle: "Consult your doctor before packing medications" },
+        { id: "custom", title: "Custom / Miscellaneous", subtitle: "Your personal additions for the Kuari Pass trek" }
+      ];
+
+      const DEFAULT_ITEMS = [
+        // Headwear & Neck
+        {
+          id: "tth-cap",
+          category: "headwear",
+          name: "Sun Hat / P-Cap with Neck Flap",
+          qty: "1",
+          availability: "",
+          note: "Bring either a wide-brim sun hat or a P-cap that covers the back of your neck.",
+          warning: false
+        },
+        {
+          id: "tth-woollen-cap",
+          category: "headwear",
+          name: "Woollen Cap / Beanie",
+          qty: "1",
+          availability: "rent",
+          note: "Retains body heat and protects ears from cold winds during early mornings and nights.",
+          warning: false
+        },
+        {
+          id: "tth-neck-gaiter",
+          category: "headwear",
+          name: "Neck Gaiters (1 Cotton + 1 Fleece)",
+          qty: "2",
+          availability: "purchase",
+          note: "Protects neck and face from sun, cold wind, and trail dust.",
+          warning: false
+        },
+
+        // Upper Body Layers
+        {
+          id: "tth-quickdry-tshirt",
+          category: "upper",
+          name: "Quick-Dry T-Shirts (Full Sleeves Preferred)",
+          qty: "3",
+          availability: "",
+          note: "Wicks sweat away to prevent chills. Bring full-sleeve t-shirts (or a mix of full and half sleeves).",
+          warning: false
+        },
+        {
+          id: "tth-fleece-tshirt",
+          category: "upper",
+          name: "Warm Fleece T-Shirt",
+          qty: "1",
+          availability: "",
+          note: "Lightweight yet warm mid-layer insulation.",
+          warning: false
+        },
+        {
+          id: "tth-fleece-jacket",
+          category: "upper",
+          name: "Fleece Jacket / Woollen Sweater",
+          qty: "1",
+          availability: "rent",
+          note: "Fleece jacket is highly recommended as a breathable insulating layer under your outer jacket.",
+          warning: false
+        },
+        {
+          id: "tth-feather-jacket",
+          category: "upper",
+          name: "Feather Jacket / Hollow-Fill Jacket",
+          qty: "1",
+          availability: "rent-purchase",
+          note: "Feather jacket is lightweight, compact & pricier; Hollow-fill jacket is bulkier, heavier & budget-friendly.",
+          warning: false
+        },
+
+        // Lower Body, Footwear & Gloves
+        {
+          id: "tth-thermals",
+          category: "lower",
+          name: "Pair of Thermals (Top & Bottom)",
+          qty: "1 Pair",
+          availability: "",
+          note: "For night/campsite sleep warmth only. NEVER wear thermals while actively trekking.",
+          warning: true
+        },
+        {
+          id: "tth-trek-pants",
+          category: "lower",
+          name: "Quick-Dry Trek Pants",
+          qty: "3",
+          availability: "",
+          note: "Must be quick-drying and breathable. DO NOT bring jeans or cotton pants.",
+          warning: true
+        },
+        {
+          id: "tth-fleece-pant",
+          category: "lower",
+          name: "Fleece Warm Pant / Wind-Stopper Pant",
+          qty: "1",
+          availability: "rent",
+          note: "Micro-fleece lined inside; highly recommended for high camp and summit morning.",
+          warning: false
+        },
+        {
+          id: "tth-trek-socks",
+          category: "lower",
+          name: "Trekking Socks",
+          qty: "6–7 Pairs",
+          availability: "",
+          note: "Provides cushioning support, keeps feet dry, and prevents blisters and friction.",
+          warning: false
+        },
+        {
+          id: "tth-warm-socks",
+          category: "lower",
+          name: "Warm Woollen / Merino Socks",
+          qty: "1 Pair",
+          availability: "",
+          note: "Use ONLY at the campsite and while sleeping to keep feet warm at altitude.",
+          warning: true
+        },
+        {
+          id: "tth-trek-shoes",
+          category: "lower",
+          name: "High-Ankle Water-Repellent Trekking Shoes",
+          qty: "1 Pair",
+          availability: "rent",
+          note: "Essential for ankle support, grip on uneven/snowy terrain, and preventing slips.",
+          warning: false
+        },
+        {
+          id: "tth-sandals",
+          category: "lower",
+          name: "Sandals with Straps",
+          qty: "1 Pair",
+          availability: "",
+          note: "Comfortable for evening campsite use so feet can breathe, plus stream/water crossings.",
+          warning: false
+        },
+        {
+          id: "tth-gloves",
+          category: "lower",
+          name: "Warm Waterproof Gloves",
+          qty: "1 Pair",
+          availability: "rent",
+          note: "Protects hands from freezing wind, snow, and wet conditions.",
+          warning: false
+        },
+
+        // Backpacks & Offloading
+        {
+          id: "tth-backpack",
+          category: "bags",
+          name: "Trekking Backpack (50–60L) with Rain Cover",
+          qty: "1",
+          availability: "rent",
+          note: "Pack a large plastic liner bag inside to keep clothes dry. If offloading, you may bring a soft duffle bag instead.",
+          offloadNote: "Offloading Active: Bring a soft duffle bag or rucksack under 11 kg (no wheeled trolley bags).",
+          warning: false
+        },
+        {
+          id: "tth-daypack",
+          category: "bags",
+          name: "Daypack (25–30L)",
+          qty: "1",
+          availability: "",
+          note: "Carries water, snacks, extra layers, and poncho on trail. Mandatory if you offload your main bag.",
+          offloadNote: "MANDATORY when offloading: Carry your 25–30L daypack with daily trail essentials.",
+          warning: true
+        },
+
+        // Trail Gear & Accessories
+        {
+          id: "tth-pole",
+          category: "gear",
+          name: "Trekking Pole",
+          qty: "1–2",
+          availability: "rent",
+          note: "Strongly recommended (carry at least 1) to improve balance and reduce knee strain on steep descents.",
+          warning: false
+        },
+        {
+          id: "tth-thermo-flask",
+          category: "gear",
+          name: "Thermo Flask (750ml / 1 Litre)",
+          qty: "1",
+          availability: "purchase",
+          note: "Mandatory for keeping drinking water warm in freezing temperatures.",
+          warning: true
+        },
+        {
+          id: "tth-water-bottle",
+          category: "gear",
+          name: "Normal Water Bottle / Hydration Pack (1 Litre)",
+          qty: "1",
+          availability: "",
+          note: "Reusable 1L bottle or hydration bladder for daytime trail hydration.",
+          warning: false
+        },
+        {
+          id: "tth-sunglasses",
+          category: "gear",
+          name: "Sports UV-Protected Sunglasses",
+          qty: "1",
+          availability: "",
+          note: "Protects eyes from harmful UV rays & snow blindness. Prescription glass users: bring oversized fit-over sunglasses, prescription-compatible frames, or prescription tinted lenses.",
+          warning: false
+        },
+        {
+          id: "tth-head-torch",
+          category: "gear",
+          name: "Head Torch + 2 Extra Pairs of Batteries",
+          qty: "1 Set",
+          availability: "rent",
+          note: "Hands-free lighting for campsite nights, tent use, and pre-dawn summit push. Carry 2 extra pairs of batteries.",
+          warning: false
+        },
+        {
+          id: "tth-poncho",
+          category: "gear",
+          name: "Rain Poncho",
+          qty: "1",
+          availability: "rent",
+          note: "Lightweight cover that protects both you and your backpack during sudden rain or snow showers.",
+          warning: false
+        },
+
+        // Personal Toiletries
+        {
+          id: "tth-sunscreen",
+          category: "toiletries",
+          name: "Sunscreen Cream (SPF 50+)",
+          qty: "1 Tube",
+          availability: "",
+          note: "High-altitude UV protection for face, ears, and neck.",
+          warning: false
+        },
+        {
+          id: "tth-moisturizer",
+          category: "toiletries",
+          name: "Moisturizer & Body Lotion",
+          qty: "1 Each",
+          availability: "",
+          note: "Prevents skin dryness and windburn in cold mountain air.",
+          warning: false
+        },
+        {
+          id: "tth-lip-balm",
+          category: "toiletries",
+          name: "Lip Balm",
+          qty: "1",
+          availability: "",
+          note: "Prevents chapped and cracked lips.",
+          warning: false
+        },
+        {
+          id: "tth-sanitizer",
+          category: "toiletries",
+          name: "Hand Sanitizer & Antibacterial Powder",
+          qty: "1 Each",
+          availability: "",
+          note: "Trail hygiene and preventing chafing/moisture.",
+          warning: false
+        },
+        {
+          id: "tth-toilet-paper",
+          category: "toiletries",
+          name: "Toilet Paper & Quick-Dry Towel",
+          qty: "1 Each",
+          availability: "",
+          note: "Essential campsite hygiene items.",
+          warning: false
+        },
+        {
+          id: "tth-dental-soap",
+          category: "toiletries",
+          name: "Soap, Toothbrush & Toothpaste",
+          qty: "1 Set",
+          availability: "",
+          note: "Travel-sized personal hygiene kit.",
+          warning: false
+        },
+        {
+          id: "tth-nail-cutter",
+          category: "toiletries",
+          name: "Nail Cutter",
+          qty: "1",
+          availability: "",
+          note: "Keep toenails trimmed before descents to prevent toe bruising inside trekking boots.",
+          warning: false
+        },
+
+        // Personal First Aid Kit
+        {
+          id: "tth-med-fever",
+          category: "firstaid",
+          name: "Painkiller & Fever Medicine",
+          qty: "1 Strip",
+          availability: "",
+          note: "Carry as per your doctor's advice.",
+          warning: false
+        },
+        {
+          id: "tth-med-headache",
+          category: "firstaid",
+          name: "Headache Medicine",
+          qty: "1 Strip",
+          availability: "",
+          note: "Carry as per your doctor's advice.",
+          warning: false
+        },
+        {
+          id: "tth-med-diarrhea",
+          category: "firstaid",
+          name: "Diarrhea Medicine",
+          qty: "1 Strip",
+          availability: "",
+          note: "Carry as per your doctor's advice.",
+          warning: false
+        },
+        {
+          id: "tth-med-acidity",
+          category: "firstaid",
+          name: "Acidity & Bloating Medicine",
+          qty: "1 Strip",
+          availability: "",
+          note: "Carry as per your doctor's advice.",
+          warning: false
+        },
+        {
+          id: "tth-med-motion",
+          category: "firstaid",
+          name: "Motion Sickness Medicine",
+          qty: "1 Strip",
+          availability: "",
+          note: "Helpful for winding mountain road journeys; carry as per your doctor's advice.",
+          warning: false
+        },
+        {
+          id: "tth-ors",
+          category: "firstaid",
+          name: "ORS / Electrolyte Powder",
+          qty: "6–8 Sachets",
+          availability: "",
+          note: "Carry enough sachets for the full 4–6 day trek duration.",
+          warning: false
+        },
+        {
+          id: "tth-bandages",
+          category: "firstaid",
+          name: "Crepe Bandage, Band-Aids & Blister Patches",
+          qty: "1 Set",
+          availability: "",
+          note: "For ankle/wrist sprain support, minor cuts, and shoe-bite blister protection.",
+          warning: false
+        },
+        {
+          id: "tth-spray",
+          category: "firstaid",
+          name: "Moov / Volini Pain-Relief Spray",
+          qty: "1 Can",
+          availability: "",
+          note: "For muscle soreness and joint stiffness.",
+          warning: false
+        },
+        {
+          id: "tth-kneecap",
+          category: "firstaid",
+          name: "Knee Cap & Personal Prescription Medicines",
+          qty: "As Needed",
+          availability: "",
+          note: "Knee cap is mandatory if you experience knee pain. Carry any personal allergy/prescription meds.",
+          warning: true
+        }
+      ];
+
+      const STORAGE_KEYS = {
+        items: "kuari_checklist_items_v3",
+        checked: "kuari_checklist_checked_v3",
+        status: "kuari_checklist_status_v3",
+        offload: "kuari_checklist_offload_v3",
+        group: "kuari_checklist_group_v3",
+        statsHidden: "kuari_checklist_stats_hidden_v3"
+      };
+
+      const FILTER_OPTIONS = [
+        { id: "all", label: "All Items" },
+        { id: "buy", label: "Need to Buy" },
+        { id: "rent", label: "Renting" },
+        { id: "have", label: "Already Have" },
+        { id: "unassigned", label: "Unassigned" },
+        { id: "unpacked", label: "Unpacked Only" },
+        { id: "tth-rent", label: "TTH Rentable" },
+        { id: "clothing", label: "Clothing & Footwear" },
+        { id: "gear", label: "Bags & Gear" },
+        { id: "toiletries", label: "Toiletries" },
+        { id: "firstaid", label: "First Aid" }
+      ];
+
+      let appState = {
+        items: [],
+        checked: {},
+        statuses: {}, // { [id]: "have" | "buy" | "rent" }
+        offloading: false,
+        groupBy: "category", // "category" | "status"
+        statsHidden: false,
+        activeFilter: "all",
+        searchQuery: ""
+      };
+
+      let deletedSnapshot = null;
+      let toastTimer = null;
+
+      function escapeHtml(str) {
+        if (str === null || str === undefined) return "";
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function cloneDefaultItems() {
+        return JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+      }
+
+      function loadFromStorage() {
+        try {
+          const savedItems = localStorage.getItem(STORAGE_KEYS.items);
+          appState.items = savedItems ? JSON.parse(savedItems) : cloneDefaultItems();
+
+          const savedChecked = localStorage.getItem(STORAGE_KEYS.checked);
+          appState.checked = savedChecked ? JSON.parse(savedChecked) : {};
+
+          const savedStatus = localStorage.getItem(STORAGE_KEYS.status);
+          appState.statuses = savedStatus ? JSON.parse(savedStatus) : {};
+
+          appState.offloading = localStorage.getItem(STORAGE_KEYS.offload) === "true";
+          appState.statsHidden = localStorage.getItem(STORAGE_KEYS.statsHidden) === "true";
+
+          const savedGroup = localStorage.getItem(STORAGE_KEYS.group);
+          if (savedGroup === "status" || savedGroup === "category") {
+            appState.groupBy = savedGroup;
+          }
+        } catch (err) {
+          console.error("Storage load error:", err);
+          appState.items = cloneDefaultItems();
+          appState.checked = {};
+          appState.statuses = {};
+        }
+      }
+
+      function saveToStorage() {
+        try {
+          localStorage.setItem(STORAGE_KEYS.items, JSON.stringify(appState.items));
+          localStorage.setItem(STORAGE_KEYS.checked, JSON.stringify(appState.checked));
+          localStorage.setItem(STORAGE_KEYS.status, JSON.stringify(appState.statuses));
+          localStorage.setItem(STORAGE_KEYS.offload, String(appState.offloading));
+          localStorage.setItem(STORAGE_KEYS.group, appState.groupBy);
+          localStorage.setItem(STORAGE_KEYS.statsHidden, String(appState.statsHidden));
+        } catch (err) {
+          console.error("Storage save error:", err);
+        }
+      }
+
+      function updateCountdown() {
+        const pill = document.getElementById("countdownPill");
+        if (!pill) return;
+        const target = new Date(2026, 11, 22); // Dec 22, 2026
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const diffDays = Math.round((target - today) / (1000 * 60 * 60 * 24));
+
+        if (diffDays > 1) {
+          pill.textContent = diffDays + " days to go";
+        } else if (diffDays === 1) {
+          pill.textContent = "Tomorrow!";
+        } else if (diffDays === 0) {
+          pill.textContent = "Trek starts today!";
+        } else {
+          pill.textContent = "Dec 22, 2026";
+        }
+      }
+
+      function syncHeaderControls() {
+        const offloadCheckbox = document.getElementById("offloadCheckbox");
+        const offloadRules = document.getElementById("offloadRules");
+        offloadCheckbox.checked = appState.offloading;
+        offloadRules.classList.toggle("hidden", !appState.offloading);
+
+        const statsGrid = document.getElementById("statsGrid");
+        const toggleStatsBtn = document.getElementById("toggleStatsBtn");
+        statsGrid.classList.toggle("hidden", appState.statsHidden);
+        toggleStatsBtn.textContent = appState.statsHidden ? "Show Stats" : "Hide Stats";
+
+        document.querySelectorAll("[data-action='set-group']").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.group === appState.groupBy);
+        });
+      }
+
+      function updateMetrics() {
+        const total = appState.items.length;
+        let packed = 0;
+        let haveCount = 0;
+        let buyCount = 0;
+        let rentCount = 0;
+        let unassignedCount = 0;
+
+        for (let i = 0; i < total; i++) {
+          const item = appState.items[i];
+          if (appState.checked[item.id]) packed++;
+          const st = appState.statuses[item.id];
+          if (st === "have") haveCount++;
+          else if (st === "buy") buyCount++;
+          else if (st === "rent") rentCount++;
+          else unassignedCount++;
+        }
+
+        const pct = total === 0 ? 0 : Math.round((packed / total) * 100);
+
+        document.getElementById("progressSummary").textContent = packed + " / " + total + " packed (" + pct + "%)";
+        document.getElementById("progressFill").style.width = pct + "%";
+
+        document.getElementById("miniFill").style.width = pct + "%";
+        document.getElementById("miniText").textContent = packed + "/" + total + " Packed (" + pct + "%)";
+
+        document.getElementById("statHave").textContent = String(haveCount);
+        document.getElementById("statBuy").textContent = String(buyCount);
+        document.getElementById("statRent").textContent = String(rentCount);
+        document.getElementById("statUnassigned").textContent = String(unassignedCount);
+      }
+
+      function renderFilterTabs() {
+        const container = document.getElementById("filterTabs");
+        container.innerHTML = FILTER_OPTIONS.map((opt) => {
+          const isActive = appState.activeFilter === opt.id ? " active" : "";
+          return '<button type="button" class="filter-tab' + isActive + '" data-action="set-filter" data-filter="' + escapeHtml(opt.id) + '">' + escapeHtml(opt.label) + "</button>";
+        }).join("");
+      }
+
+      function matchesCurrentFilters(item) {
+        const st = appState.statuses[item.id] || "";
+        const f = appState.activeFilter;
+
+        if (f === "have" && st !== "have") return false;
+        if (f === "buy" && st !== "buy") return false;
+        if (f === "rent" && st !== "rent") return false;
+        if (f === "unassigned" && st !== "") return false;
+        if (f === "unpacked" && appState.checked[item.id]) return false;
+        if (f === "tth-rent" && item.availability !== "rent" && item.availability !== "rent-purchase") return false;
+        if (f === "clothing" && item.category !== "headwear" && item.category !== "upper" && item.category !== "lower") return false;
+        if (f === "gear" && item.category !== "bags" && item.category !== "gear" && item.category !== "custom") return false;
+        if (f === "toiletries" && item.category !== "toiletries") return false;
+        if (f === "firstaid" && item.category !== "firstaid") return false;
+
+        if (appState.searchQuery) {
+          const q = appState.searchQuery.toLowerCase();
+          const haystack = (item.name + " " + (item.note || "") + " " + (item.qty || "")).toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+
+        return true;
+      }
+
+      function buildItemRowHtml(item, showCategoryBadge) {
+        const isPacked = Boolean(appState.checked[item.id]);
+        const status = appState.statuses[item.id] || "";
+        const showOffloadCallout = appState.offloading && item.offloadNote && !isPacked;
+
+        let rowClasses = "item-row";
+        if (isPacked) rowClasses += " packed";
+        if (appState.offloading && item.offloadNote && !isPacked) rowClasses += " offload-highlight";
+
+        let availBadge = "";
+        if (item.availability === "rent") {
+          availBadge = '<span class="badge badge-tth-rent">Rentable via TTH</span>';
+        } else if (item.availability === "purchase") {
+          availBadge = '<span class="badge badge-tth-buy">Purchasable via TTH</span>';
+        } else if (item.availability === "rent-purchase") {
+          availBadge = '<span class="badge badge-tth-rent">Rent / Buy via TTH</span>';
+        }
+
+        let catBadge = "";
+        if (showCategoryBadge) {
+          const catObj = CATEGORIES.find((c) => c.id === item.category);
+          if (catObj) {
+            catBadge = '<span class="badge badge-cat">' + escapeHtml(catObj.title) + "</span>";
+          }
+        }
+
+        const noteHtml = item.note
+          ? '<p class="item-note' + (item.warning && !isPacked ? " warning" : "") + '">' +
+            (item.warning && !isPacked ? "⚠ " : "") +
+            escapeHtml(item.note) +
+            "</p>"
+          : "";
+
+        const offloadHtml = showOffloadCallout
+          ? '<div class="offload-callout">' + escapeHtml(item.offloadNote) + "</div>"
+          : "";
+
+        const printLabel = status === "have" ? "Already Have" : status === "buy" ? "Need to Buy" : status === "rent" ? "Renting" : "Unassigned";
+
+        return (
+          '<div class="' + rowClasses + '" data-item-id="' + escapeHtml(item.id) + '">' +
+            '<input type="checkbox" class="item-check" data-action="toggle-pack" data-id="' + escapeHtml(item.id) + '"' + (isPacked ? " checked" : "") + ' aria-label="Mark ' + escapeHtml(item.name) + ' as packed" />' +
+            '<div class="item-body">' +
+              '<div class="item-info">' +
+                '<div class="item-title-line">' +
+                  '<span class="item-name" data-action="toggle-pack" data-id="' + escapeHtml(item.id) + '">' + escapeHtml(item.name) + "</span>" +
+                  '<span class="badge badge-qty">' + escapeHtml(item.qty || "1") + "</span>" +
+                  availBadge +
+                  catBadge +
+                "</div>" +
+                noteHtml +
+                offloadHtml +
+              "</div>" +
+              '<div class="item-controls no-print">' +
+                '<div class="status-group" role="group" aria-label="Sourcing status">' +
+                  '<button type="button" class="status-pill' + (status === "have" ? " active-have" : "") + '" data-action="set-status" data-id="' + escapeHtml(item.id) + '" data-status="have">Already Have</button>' +
+                  '<button type="button" class="status-pill' + (status === "buy" ? " active-buy" : "") + '" data-action="set-status" data-id="' + escapeHtml(item.id) + '" data-status="buy">Need to Buy</button>' +
+                  '<button type="button" class="status-pill' + (status === "rent" ? " active-rent" : "") + '" data-action="set-status" data-id="' + escapeHtml(item.id) + '" data-status="rent">Renting</button>' +
+                "</div>" +
+                '<div class="crud-actions">' +
+                  '<button type="button" class="icon-btn" data-action="open-edit" data-id="' + escapeHtml(item.id) + '" title="Edit item" aria-label="Edit item">' +
+                    '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>' +
+                  "</button>" +
+                  '<button type="button" class="icon-btn delete" data-action="delete-item" data-id="' + escapeHtml(item.id) + '" title="Remove item" aria-label="Remove item">' +
+                    '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>' +
+                  "</button>" +
+                "</div>" +
+              "</div>" +
+              '<span class="print-status">' + escapeHtml(printLabel) + "</span>" +
+            "</div>" +
+          "</div>"
+        );
+      }
+
+      function renderChecklist() {
+        const container = document.getElementById("checklistContainer");
+        const filteredItems = appState.items.filter(matchesCurrentFilters);
+
+        if (filteredItems.length === 0) {
+          container.innerHTML =
+            '<div class="empty-state">' +
+              "<h3>No matching checklist items found</h3>" +
+              "<p>Try clearing your search or switching back to All Items.</p>" +
+              '<button type="button" class="btn btn-primary" data-action="reset-filters">Reset Filters</button>' +
+            "</div>";
+          return;
+        }
+
+        let groups = [];
+
+        if (appState.groupBy === "status") {
+          const statusDefs = [
+            { id: "buy", title: "Need to Buy (Shopping List)", subtitle: "Items to purchase before December 22" },
+            { id: "rent", title: "Renting via Trek The Himalayas", subtitle: "Gear to reserve/collect at TTH base camp" },
+            { id: "have", title: "Already Have (Ready in Wardrobe)", subtitle: "Owned gear ready to pack" },
+            { id: "", title: "Unassigned Status", subtitle: "Tag these as Already Have, Need to Buy, or Renting" }
+          ];
+
+          groups = statusDefs
+            .map((grp) => {
+              const items = filteredItems.filter((it) => (appState.statuses[it.id] || "") === grp.id);
+              return { title: grp.title, subtitle: grp.subtitle, items: items, showCat: true };
+            })
+            .filter((g) => g.items.length > 0);
+        } else {
+          groups = CATEGORIES
+            .map((cat) => {
+              const items = filteredItems.filter((it) => it.category === cat.id);
+              return { title: cat.title, subtitle: cat.subtitle, items: items, showCat: false };
+            })
+            .filter((g) => g.items.length > 0);
+        }
+
+        container.innerHTML = groups
+          .map((group) => {
+            const packedInGroup = group.items.filter((it) => Boolean(appState.checked[it.id])).length;
+            const rowsHtml = group.items.map((it) => buildItemRowHtml(it, group.showCat)).join("");
+
+            return (
+              '<article class="category-card">' +
+                '<div class="category-header">' +
+                  "<div>" +
+                    "<h2>" + escapeHtml(group.title) + "</h2>" +
+                    "<p>" + escapeHtml(group.subtitle) + "</p>" +
+                  "</div>" +
+                  '<span class="category-count">' + packedInGroup + " / " + group.items.length + " packed</span>" +
+                "</div>" +
+                '<div class="items-divider">' + rowsHtml + "</div>" +
+              "</article>"
+            );
+          })
+          .join("");
+      }
+
+      function showToast(message, showUndo) {
+        const toast = document.getElementById("toast");
+        const toastText = document.getElementById("toastText");
+        const toastUndo = document.getElementById("toastUndo");
+
+        toastText.textContent = message;
+        toastUndo.style.display = showUndo ? "inline-block" : "none";
+        toast.classList.add("visible");
+
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove("visible");
+          if (showUndo) deletedSnapshot = null;
+        }, showUndo ? 5000 : 2600);
+      }
+
+      function openItemModal(editId) {
+        const modal = document.getElementById("itemModal");
+        const titleEl = document.getElementById("itemModalTitle");
+        const submitBtn = document.getElementById("itemSubmitBtn");
+        const idField = document.getElementById("editItemId");
+
+        if (editId) {
+          const item = appState.items.find((it) => it.id === editId);
+          if (!item) return;
+
+          titleEl.textContent = "Edit Packing Item";
+          submitBtn.textContent = "Save Changes";
+          idField.value = item.id;
+          document.getElementById("itemNameInput").value = item.name;
+          document.getElementById("itemCategoryInput").value = item.category || "gear";
+          document.getElementById("itemQtyInput").value = item.qty || "1";
+          document.getElementById("itemStatusInput").value = appState.statuses[item.id] || "";
+          document.getElementById("itemTthInput").value = item.availability || "";
+          document.getElementById("itemNoteInput").value = item.note || "";
+          document.getElementById("itemWarningInput").checked = Boolean(item.warning);
+        } else {
+          titleEl.textContent = "Add Packing Item";
+          submitBtn.textContent = "Add to Checklist";
+          idField.value = "";
+          document.getElementById("itemForm").reset();
+          document.getElementById("itemQtyInput").value = "1";
+          document.getElementById("itemCategoryInput").value = "gear";
+        }
+
+        modal.classList.remove("hidden");
+        document.getElementById("itemNameInput").focus();
+      }
+
+      function closeItemModal() {
+        document.getElementById("itemModal").classList.add("hidden");
+        document.getElementById("itemForm").reset();
+        document.getElementById("editItemId").value = "";
+      }
+
+      function handleItemFormSubmit(e) {
+        e.preventDefault();
+        const editId = document.getElementById("editItemId").value.trim();
+        const name = document.getElementById("itemNameInput").value.trim();
+        const category = document.getElementById("itemCategoryInput").value;
+        const qty = document.getElementById("itemQtyInput").value.trim() || "1";
+        const statusVal = document.getElementById("itemStatusInput").value;
+        const tthVal = document.getElementById("itemTthInput").value;
+        const note = document.getElementById("itemNoteInput").value.trim();
+        const warning = document.getElementById("itemWarningInput").checked;
+
+        if (!name) return;
+
+        if (editId) {
+          const idx = appState.items.findIndex((it) => it.id === editId);
+          if (idx !== -1) {
+            appState.items[idx] = {
+              ...appState.items[idx],
+              name: name,
+              category: category,
+              qty: qty,
+              availability: tthVal,
+              note: note,
+              warning: warning
+            };
+            if (statusVal) {
+              appState.statuses[editId] = statusVal;
+            } else {
+              delete appState.statuses[editId];
+            }
+            saveToStorage();
+            closeItemModal();
+            renderChecklist();
+            updateMetrics();
+            showToast('Updated "' + name + '"', false);
+          }
+        } else {
+          const newId = "custom-" + Date.now();
+          appState.items.push({
+            id: newId,
+            category: category,
+            name: name,
+            qty: qty,
+            availability: tthVal,
+            note: note,
+            warning: warning
+          });
+          if (statusVal) {
+            appState.statuses[newId] = statusVal;
+          }
+          saveToStorage();
+          closeItemModal();
+          renderChecklist();
+          updateMetrics();
+          showToast('Added "' + name + '"', false);
+        }
+      }
+
+      function deleteItemById(id) {
+        const idx = appState.items.findIndex((it) => it.id === id);
+        if (idx === -1) return;
+
+        const removed = appState.items[idx];
+        deletedSnapshot = {
+          item: removed,
+          index: idx,
+          wasChecked: Boolean(appState.checked[id]),
+          status: appState.statuses[id] || ""
+        };
+
+        appState.items.splice(idx, 1);
+        delete appState.checked[id];
+        delete appState.statuses[id];
+
+        saveToStorage();
+        renderChecklist();
+        updateMetrics();
+        showToast('Removed "' + removed.name + '"', true);
+      }
+
+      function undoLastDelete() {
+        if (!deletedSnapshot) return;
+        const snap = deletedSnapshot;
+        const pos = Math.min(snap.index, appState.items.length);
+        appState.items.splice(pos, 0, snap.item);
+
+        if (snap.wasChecked) appState.checked[snap.item.id] = true;
+        if (snap.status) appState.statuses[snap.item.id] = snap.status;
+
+        deletedSnapshot = null;
+        saveToStorage();
+        renderChecklist();
+        updateMetrics();
+        showToast('Restored "' + snap.item.name + '"', false);
+      }
+
+      function copySummaryToClipboard() {
+        const groups = { buy: [], rent: [], have: [], unassigned: [] };
+
+        appState.items.forEach((it) => {
+          const st = appState.statuses[it.id] || "unassigned";
+          const mark = appState.checked[it.id] ? "[x]" : "[ ]";
+          const line = mark + " " + it.name + " (" + (it.qty || "1") + ")";
+          if (groups[st]) {
+            groups[st].push(line);
+          } else {
+            groups.unassigned.push(line);
+          }
+        });
+
+        const sections = [
+          "KUARI PASS TREK — PACKING SUMMARY (DEC 22, 2026)",
+          "Offloading Main Bag: " + (appState.offloading ? "Yes (Max 11 kg soft bag + 25–30L daypack)" : "No"),
+          ""
+        ];
+
+        if (groups.buy.length) {
+          sections.push("NEED TO BUY (" + groups.buy.length + "):", ...groups.buy, "");
+        }
+        if (groups.rent.length) {
+          sections.push("RENTING VIA TTH (" + groups.rent.length + "):", ...groups.rent, "");
+        }
+        if (groups.have.length) {
+          sections.push("ALREADY HAVE (" + groups.have.length + "):", ...groups.have, "");
+        }
+        if (groups.unassigned.length) {
+          sections.push("UNASSIGNED (" + groups.unassigned.length + "):", ...groups.unassigned, "");
+        }
+
+        const text = sections.join("\n").trim();
+
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+          showToast("Summary copied to clipboard!", false);
+        } catch (err) {
+          showToast("Could not copy automatically.", false);
+        }
+        document.body.removeChild(textarea);
+      }
+
+      function setupScrollMiniBar() {
+        const header = document.getElementById("siteHeader");
+        const miniBar = document.getElementById("miniBar");
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            const rect = header.getBoundingClientRect();
+            const isPast = rect.bottom < 0;
+            miniBar.classList.toggle("visible", isPast);
+            miniBar.setAttribute("aria-hidden", String(!isPast));
+          },
+          { passive: true }
+        );
+      }
+
+      function bindEvents() {
+        // Global click delegation
+        document.addEventListener("click", (e) => {
+          const target = e.target.closest("[data-action]");
+          if (!target) return;
+
+          const action = target.dataset.action;
+
+          if (action === "open-add") {
+            openItemModal(null);
+          } else if (action === "open-edit") {
+            openItemModal(target.dataset.id);
+          } else if (action === "close-item-modal") {
+            closeItemModal();
+          } else if (action === "delete-item") {
+            deleteItemById(target.dataset.id);
+          } else if (action === "undo-delete") {
+            undoLastDelete();
+          } else if (action === "toggle-pack") {
+            const id = target.dataset.id;
+            if (appState.checked[id]) {
+              delete appState.checked[id];
+            } else {
+              appState.checked[id] = true;
+            }
+            saveToStorage();
+            renderChecklist();
+            updateMetrics();
+          } else if (action === "set-status") {
+            const id = target.dataset.id;
+            const newStatus = target.dataset.status;
+            if (appState.statuses[id] === newStatus) {
+              delete appState.statuses[id];
+            } else {
+              appState.statuses[id] = newStatus;
+            }
+            saveToStorage();
+            renderChecklist();
+            updateMetrics();
+          } else if (action === "set-filter") {
+            appState.activeFilter = target.dataset.filter;
+            renderFilterTabs();
+            renderChecklist();
+          } else if (action === "quick-filter") {
+            const f = target.dataset.filter;
+            appState.activeFilter = appState.activeFilter === f ? "all" : f;
+            renderFilterTabs();
+            renderChecklist();
+          } else if (action === "reset-filters") {
+            appState.activeFilter = "all";
+            appState.searchQuery = "";
+            document.getElementById("searchInput").value = "";
+            document.getElementById("searchClear").classList.remove("visible");
+            renderFilterTabs();
+            renderChecklist();
+          } else if (action === "set-group") {
+            appState.groupBy = target.dataset.group;
+            saveToStorage();
+            syncHeaderControls();
+            renderChecklist();
+          } else if (action === "toggle-stats") {
+            appState.statsHidden = !appState.statsHidden;
+            saveToStorage();
+            syncHeaderControls();
+          } else if (action === "copy-summary") {
+            copySummaryToClipboard();
+          } else if (action === "print") {
+            window.print();
+          } else if (action === "open-reset") {
+            document.getElementById("resetModal").classList.remove("hidden");
+          } else if (action === "close-reset-modal") {
+            document.getElementById("resetModal").classList.add("hidden");
+          } else if (action === "confirm-reset") {
+            const mode = target.dataset.mode;
+            if (mode === "packed") {
+              appState.checked = {};
+              showToast("All packed checkboxes cleared", false);
+            } else if (mode === "statuses") {
+              appState.checked = {};
+              appState.statuses = {};
+              showToast("Checkboxes & Have/Buy/Rent tags cleared", false);
+            } else if (mode === "factory") {
+              appState.items = cloneDefaultItems();
+              appState.checked = {};
+              appState.statuses = {};
+              showToast("Restored original TTH Kuari Pass list", false);
+            }
+            saveToStorage();
+            document.getElementById("resetModal").classList.add("hidden");
+            renderChecklist();
+            updateMetrics();
+          } else if (action === "clear-search") {
+            appState.searchQuery = "";
+            const input = document.getElementById("searchInput");
+            input.value = "";
+            document.getElementById("searchClear").classList.remove("visible");
+            renderChecklist();
+            input.focus();
+          } else if (action === "scroll-top") {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        });
+
+        // Offloading switch change
+        document.getElementById("offloadCheckbox").addEventListener("change", (e) => {
+          appState.offloading = e.target.checked;
+          saveToStorage();
+          syncHeaderControls();
+          renderChecklist();
+        });
+
+        // Search input
+        document.getElementById("searchInput").addEventListener("input", (e) => {
+          appState.searchQuery = e.target.value.trim();
+          document.getElementById("searchClear").classList.toggle("visible", appState.searchQuery.length > 0);
+          renderChecklist();
+        });
+
+        // Item modal form submission
+        document.getElementById("itemForm").addEventListener("submit", handleItemFormSubmit);
+
+        // Close modals when clicking backdrop or pressing Escape
+        document.getElementById("itemModal").addEventListener("click", (e) => {
+          if (e.target.id === "itemModal") closeItemModal();
+        });
+        document.getElementById("resetModal").addEventListener("click", (e) => {
+          if (e.target.id === "resetModal") {
+            document.getElementById("resetModal").classList.add("hidden");
+          }
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            closeItemModal();
+            document.getElementById("resetModal").classList.add("hidden");
+          }
+        });
+      }
+
+      // Initialize app
+      loadFromStorage();
+      updateCountdown();
+      syncHeaderControls();
+      renderFilterTabs();
+      renderChecklist();
+      updateMetrics();
+      setupScrollMiniBar();
+      bindEvents();
+    })();
+  </script>
+</body>
+</html>
